@@ -1,0 +1,8 @@
+{
+  "name": "AI Transit Planner",
+  "description": "An intelligent, voice-enabled transit planning application powered by Google Gemini AI. Get real-time, location-aware transit information through a conversational interface.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
